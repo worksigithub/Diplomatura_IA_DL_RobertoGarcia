@@ -11,3 +11,7 @@ ejercicios de presupuesto personal, condicionales `if/else`, cálculo de aumento
 **Operaciones:** Uso de operaciones matemáticas automáticas (`+`, `-`, `*`, `/`). 3.
 **Condicionales (`if`/`else`):** Lógica para la toma de decisiones según los valores
 ingresados. 4. **Bucles (`for`):** Automatización de repeticiones y proyecciones numéricas.
+
+# TPI Grupal: Grupo 013
+
+
